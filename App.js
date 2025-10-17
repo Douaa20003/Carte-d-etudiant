@@ -25,7 +25,7 @@ export default function App() {
           <View style={styles.infoContainer}>
             <Text style={styles.name}>Nom : <Text style={styles.value}>Douae</Text></Text>
             <Text style={styles.name}>Prénom : <Text style={styles.value}>Tbibi</Text></Text>
-                        <Text style={styles.name}>Niveau : <Text style={styles.value}>3eme Annee IIR</Text></Text>
+                        <Text style={styles.name}>Niveau : <Text style={styles.value}>4eme Annee IIR</Text></Text>
             <Text style={styles.name}>CIN : <Text style={styles.value}>BL333333</Text></Text>
             <Text style={styles.name}>Matricule : <Text style={styles.value}>C-2025-000237</Text></Text>
 
